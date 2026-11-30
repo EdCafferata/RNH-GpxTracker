@@ -193,3 +193,12 @@
 "ALLTREXX_ERROR_RATE" = "Too many requests in a row. Try again in a few minutes.";
 "ALLTREXX_ERROR_NAME" = "This name is not allowed. Choose another name.";
 "ALLTREXX_ERROR_SERVER" = "Alltrexx.live cannot be reached right now. Try again later.";
+"ALLTREXX_UNLINK_TITLE" = "Unlink from alltrexx.live";
+"ALLTREXX_UNLINK_MESSAGE" = "You can just stop sharing, or also have all your data on alltrexx.live deleted.\n\nUnlink only: your position is no longer shared. Your previously shared route and boat name are kept according to our privacy policy (up to 7 years) and you can link again later.\n\nDelete all data: we immediately and permanently delete your tracker, boat name and all stored positions from alltrexx.live. This is your right to erasure (Article 17 GDPR). This cannot be undone. The GPX files on your phone are kept.\n\nMore information: %@";
+"ALLTREXX_UNLINK_ONLY" = "Unlink only";
+"ALLTREXX_UNLINK_DELETE" = "Unlink and delete all data";
+"ALLTREXX_DELETE_CONFIRM" = "Permanently delete all data on alltrexx.live? This cannot be undone.";
+"ALLTREXX_DELETE" = "Delete";
+"ALLTREXX_DELETED" = "Your data on alltrexx.live has been deleted.";
+"ALLTREXX_DELETED_COUNT" = "Your data on alltrexx.live has been deleted (%d positions).";
+"ALLTREXX_RETRY" = "Try again";

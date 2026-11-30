@@ -193,3 +193,12 @@
 "ALLTREXX_ERROR_RATE" = "Te veel aanvragen achter elkaar. Probeer het over een paar minuten opnieuw.";
 "ALLTREXX_ERROR_NAME" = "Deze naam is niet toegestaan. Kies een andere naam.";
 "ALLTREXX_ERROR_SERVER" = "Alltrexx.live is nu niet bereikbaar. Probeer het later opnieuw.";
+"ALLTREXX_UNLINK_TITLE" = "Ontkoppelen van alltrexx.live";
+"ALLTREXX_UNLINK_MESSAGE" = "Je kunt alleen het delen stoppen of ook al je gegevens op alltrexx.live laten verwijderen.\n\nAlleen ontkoppelen: je positie wordt niet meer gedeeld. Je eerder gedeelde route en bootnaam blijven bewaard volgens ons privacybeleid (maximaal 7 jaar) en je kunt later opnieuw koppelen.\n\nAlle gegevens wissen: we verwijderen direct en definitief je tracker, bootnaam en alle opgeslagen posities van alltrexx.live. Dit is je recht op gegevenswissing (artikel 17 AVG). Dit kan niet ongedaan worden gemaakt. De GPX-bestanden op je telefoon blijven bestaan.\n\nMeer informatie: %@";
+"ALLTREXX_UNLINK_ONLY" = "Alleen ontkoppelen";
+"ALLTREXX_UNLINK_DELETE" = "Ontkoppelen en alle gegevens wissen";
+"ALLTREXX_DELETE_CONFIRM" = "Alle gegevens op alltrexx.live definitief verwijderen? Dit kan niet ongedaan worden gemaakt.";
+"ALLTREXX_DELETE" = "Verwijderen";
+"ALLTREXX_DELETED" = "Je gegevens op alltrexx.live zijn verwijderd.";
+"ALLTREXX_DELETED_COUNT" = "Je gegevens op alltrexx.live zijn verwijderd (%d posities).";
+"ALLTREXX_RETRY" = "Opnieuw proberen";

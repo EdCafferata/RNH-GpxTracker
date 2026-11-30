@@ -87,6 +87,39 @@ enum AlltrexxKoppeling {
         [tokenKey, trackerIdKey, naamKey, actiefKey].forEach { UserDefaults.standard.removeObject(forKey: $0) }
     }
 
+    /// Recht op gegevenswissing (AVG art. 17): verwijdert tracker, bootnaam en alle posities op alltrexx.live
+    /// via `POST /api/mobiel/verwijder` en ontkoppelt daarna lokaal. 403 = al weg → ook lokaal ontkoppelen.
+    /// Bij 429/netwerkfout blijft het token staan, zodat de gebruiker het opnieuw kan proberen.
+    /// Resultaat: aantal verwijderde posities (nil als de server het niet meldt / al verwijderd).
+    static func verwijderAlleGegevens(klaar: @escaping (Result<Int?, Error>) -> Void) {
+        guard let token = token else { klaar(.success(nil)); return }
+        var request = URLRequest(url: basisURL.appendingPathComponent("/api/mobiel/verwijder"))
+        request.httpMethod = "POST"
+        request.timeoutInterval = 30
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.httpBody = try? JSONSerialization.data(withJSONObject: ["token": token])
+        URLSession.shared.dataTask(with: request) { data, response, error in
+            let status = (response as? HTTPURLResponse)?.statusCode ?? 0
+            let resultaat: Result<Int?, Error>
+            if let error = error {
+                resultaat = .failure(error)
+            } else if status == 429 {
+                resultaat = .failure(Fout.teVaak)
+            } else if status == 403 {
+                resultaat = .success(nil)
+            } else if (200...299).contains(status) {
+                let json = data.flatMap { try? JSONSerialization.jsonObject(with: $0) as? [String: Any] }
+                resultaat = .success(json?["posities"] as? Int)
+            } else {
+                resultaat = .failure(Fout.server(status))
+            }
+            DispatchQueue.main.async {
+                if case .success = resultaat { ontkoppel() }
+                klaar(resultaat)
+            }
+        }.resume()
+    }
+
     /// Door de ViewController bij elke GPS-update aangeroepen; verstuurt hooguit elke `interval` seconden.
     static func nieuwePositie(_ locatie: CLLocation) {
         guard actief, let token = token else { return }

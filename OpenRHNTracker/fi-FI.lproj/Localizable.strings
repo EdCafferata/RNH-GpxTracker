@@ -137,3 +137,12 @@ Created by Phiilman on 28.03.20.
 "ALLTREXX_ERROR_RATE" = "Liian monta pyyntöä peräkkäin. Yritä uudelleen muutaman minuutin kuluttua.";
 "ALLTREXX_ERROR_NAME" = "Tämä nimi ei ole sallittu. Valitse toinen nimi.";
 "ALLTREXX_ERROR_SERVER" = "Alltrexx.live ei ole juuri nyt tavoitettavissa. Yritä myöhemmin uudelleen.";
+"ALLTREXX_UNLINK_TITLE" = "Irrota alltrexx.livestä";
+"ALLTREXX_UNLINK_MESSAGE" = "Voit vain lopettaa jakamisen tai poistattaa myös kaikki tietosi alltrexx.livestä.\n\nVain irrotus: sijaintiasi ei enää jaeta. Aiemmin jaettu reittisi ja veneesi nimi säilytetään tietosuojakäytäntömme mukaisesti (enintään 7 vuotta), ja voit yhdistää myöhemmin uudelleen.\n\nPoista kaikki tiedot: poistamme heti ja pysyvästi seurantalaitteesi, veneesi nimen ja kaikki tallennetut sijainnit alltrexx.livestä. Tämä on oikeutesi tietojen poistamiseen (GDPR 17 artikla). Toimintoa ei voi perua. Puhelimesi GPX-tiedostot säilyvät.\n\nLisätietoja: %@";
+"ALLTREXX_UNLINK_ONLY" = "Vain irrotus";
+"ALLTREXX_UNLINK_DELETE" = "Irrota ja poista kaikki tiedot";
+"ALLTREXX_DELETE_CONFIRM" = "Poistetaanko kaikki alltrexx.liven tiedot pysyvästi? Toimintoa ei voi perua.";
+"ALLTREXX_DELETE" = "Poista";
+"ALLTREXX_DELETED" = "Tietosi alltrexx.livestä on poistettu.";
+"ALLTREXX_DELETED_COUNT" = "Tietosi alltrexx.livestä on poistettu (%d sijaintia).";
+"ALLTREXX_RETRY" = "Yritä uudelleen";

@@ -184,3 +184,12 @@
 "ALLTREXX_ERROR_RATE" = "请求过于频繁。请几分钟后再试。";
 "ALLTREXX_ERROR_NAME" = "此名称不被允许。请换一个名称。";
 "ALLTREXX_ERROR_SERVER" = "目前无法连接 Alltrexx.live。请稍后再试。";
+"ALLTREXX_UNLINK_TITLE" = "与 alltrexx.live 解除关联";
+"ALLTREXX_UNLINK_MESSAGE" = "你可以仅停止共享，也可以同时删除你在 alltrexx.live 上的所有数据。\n\n仅解除关联：不再共享你的位置。你之前共享的航迹和船名将按我们的隐私政策保留（最长 7 年），之后可以重新关联。\n\n删除所有数据：我们会立即并永久删除你在 alltrexx.live 上的追踪器、船名和所有已保存的位置。这是你的删除权（GDPR 第 17 条）。此操作无法撤销。手机上的 GPX 文件会保留。\n\n更多信息：%@";
+"ALLTREXX_UNLINK_ONLY" = "仅解除关联";
+"ALLTREXX_UNLINK_DELETE" = "解除关联并删除所有数据";
+"ALLTREXX_DELETE_CONFIRM" = "永久删除 alltrexx.live 上的所有数据？此操作无法撤销。";
+"ALLTREXX_DELETE" = "删除";
+"ALLTREXX_DELETED" = "你在 alltrexx.live 上的数据已删除。";
+"ALLTREXX_DELETED_COUNT" = "你在 alltrexx.live 上的数据已删除（%d 个位置）。";
+"ALLTREXX_RETRY" = "重试";

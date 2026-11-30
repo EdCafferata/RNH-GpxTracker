@@ -150,3 +150,12 @@
 "ALLTREXX_ERROR_RATE" = "Zu viele Anfragen hintereinander. Versuche es in ein paar Minuten erneut.";
 "ALLTREXX_ERROR_NAME" = "Dieser Name ist nicht erlaubt. Wähle einen anderen Namen.";
 "ALLTREXX_ERROR_SERVER" = "Alltrexx.live ist gerade nicht erreichbar. Versuche es später erneut.";
+"ALLTREXX_UNLINK_TITLE" = "Von alltrexx.live trennen";
+"ALLTREXX_UNLINK_MESSAGE" = "Du kannst nur das Teilen beenden oder auch alle deine Daten auf alltrexx.live löschen lassen.\n\nNur trennen: Deine Position wird nicht mehr geteilt. Deine bisher geteilte Route und dein Bootsname bleiben gemäß unserer Datenschutzerklärung gespeichert (höchstens 7 Jahre), und du kannst dich später erneut verbinden.\n\nAlle Daten löschen: Wir löschen sofort und endgültig deinen Tracker, deinen Bootsnamen und alle gespeicherten Positionen von alltrexx.live. Das ist dein Recht auf Löschung (Artikel 17 DSGVO). Dies kann nicht rückgängig gemacht werden. Die GPX-Dateien auf deinem Telefon bleiben erhalten.\n\nWeitere Informationen: %@";
+"ALLTREXX_UNLINK_ONLY" = "Nur trennen";
+"ALLTREXX_UNLINK_DELETE" = "Trennen und alle Daten löschen";
+"ALLTREXX_DELETE_CONFIRM" = "Alle Daten auf alltrexx.live endgültig löschen? Dies kann nicht rückgängig gemacht werden.";
+"ALLTREXX_DELETE" = "Löschen";
+"ALLTREXX_DELETED" = "Deine Daten auf alltrexx.live wurden gelöscht.";
+"ALLTREXX_DELETED_COUNT" = "Deine Daten auf alltrexx.live wurden gelöscht (%d Positionen).";
+"ALLTREXX_RETRY" = "Erneut versuchen";

@@ -672,9 +672,58 @@ extension PreferencesTableViewController {
         case 1:
             UIApplication.shared.open(AlltrexxKoppeling.liveKaartURL)
         default:
-            AlltrexxKoppeling.ontkoppel()
-            tableView.reloadSections(IndexSet(integer: kAlltrexxSection), with: .automatic)
+            vraagOntkoppelen(bron: tableView.cellForRow(at: IndexPath(row: row, section: kAlltrexxSection)))
         }
+    }
+
+    /// Ontkoppelen: alleen het delen stoppen, of ook alle gegevens op alltrexx.live wissen (AVG art. 17).
+    private func vraagOntkoppelen(bron: UIView?) {
+        let uitleg = String(format: NSLocalizedString("ALLTREXX_UNLINK_MESSAGE", comment: ""),
+                            "https://cafferata.info/rnh-tracker/privacy.html")
+        let sheet = UIAlertController(title: NSLocalizedString("ALLTREXX_UNLINK_TITLE", comment: ""),
+                                      message: uitleg, preferredStyle: .actionSheet)
+        sheet.addAction(UIAlertAction(title: NSLocalizedString("ALLTREXX_UNLINK_ONLY", comment: ""), style: .default) { [weak self] _ in
+            AlltrexxKoppeling.ontkoppel()
+            self?.tableView.reloadSections(IndexSet(integer: kAlltrexxSection), with: .automatic)
+        })
+        sheet.addAction(UIAlertAction(title: NSLocalizedString("ALLTREXX_UNLINK_DELETE", comment: ""), style: .destructive) { [weak self] _ in
+            self?.bevestigWissen()
+        })
+        sheet.addAction(UIAlertAction(title: NSLocalizedString("CANCEL", comment: ""), style: .cancel))
+        if let pop = sheet.popoverPresentationController {
+            pop.sourceView = bron ?? view
+            pop.sourceRect = (bron ?? view).bounds
+        }
+        present(sheet, animated: true)
+    }
+
+    private func bevestigWissen() {
+        let alert = UIAlertController(title: nil,
+                                      message: NSLocalizedString("ALLTREXX_DELETE_CONFIRM", comment: ""),
+                                      preferredStyle: .alert)
+        alert.addAction(UIAlertAction(title: NSLocalizedString("CANCEL", comment: ""), style: .cancel))
+        alert.addAction(UIAlertAction(title: NSLocalizedString("ALLTREXX_DELETE", comment: ""), style: .destructive) { [weak self] _ in
+            AlltrexxKoppeling.verwijderAlleGegevens { resultaat in
+                guard let self = self else { return }
+                self.tableView.reloadSections(IndexSet(integer: kAlltrexxSection), with: .automatic)
+                let melding: UIAlertController
+                switch resultaat {
+                case .success(let aantal):
+                    let tekst = aantal.map { String(format: NSLocalizedString("ALLTREXX_DELETED_COUNT", comment: ""), $0) }
+                        ?? NSLocalizedString("ALLTREXX_DELETED", comment: "")
+                    melding = UIAlertController(title: "Alltrexx.live", message: tekst, preferredStyle: .alert)
+                    melding.addAction(UIAlertAction(title: "OK", style: .default))
+                case .failure(let fout):
+                    melding = UIAlertController(title: "Alltrexx.live", message: fout.localizedDescription, preferredStyle: .alert)
+                    melding.addAction(UIAlertAction(title: NSLocalizedString("CANCEL", comment: ""), style: .cancel))
+                    melding.addAction(UIAlertAction(title: NSLocalizedString("ALLTREXX_RETRY", comment: ""), style: .default) { _ in
+                        self.bevestigWissen()
+                    })
+                }
+                self.present(melding, animated: true)
+            }
+        })
+        present(alert, animated: true)
     }
 
     private func vraagBootnaamEnKoppel() {

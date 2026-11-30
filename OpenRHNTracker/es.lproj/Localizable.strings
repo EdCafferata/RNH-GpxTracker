@@ -181,3 +181,12 @@
 "ALLTREXX_ERROR_RATE" = "Demasiadas solicitudes seguidas. Inténtalo de nuevo en unos minutos.";
 "ALLTREXX_ERROR_NAME" = "Este nombre no está permitido. Elige otro.";
 "ALLTREXX_ERROR_SERVER" = "No se puede acceder a Alltrexx.live ahora. Inténtalo más tarde.";
+"ALLTREXX_UNLINK_TITLE" = "Desvincular de alltrexx.live";
+"ALLTREXX_UNLINK_MESSAGE" = "Puedes dejar solo de compartir o también hacer que se eliminen todos tus datos de alltrexx.live.\n\nSolo desvincular: tu posición deja de compartirse. La ruta y el nombre del barco que ya compartiste se conservan según nuestra política de privacidad (máximo 7 años) y puedes volver a vincular más tarde.\n\nBorrar todos los datos: eliminamos de inmediato y de forma definitiva tu rastreador, el nombre del barco y todas las posiciones guardadas de alltrexx.live. Es tu derecho de supresión (artículo 17 del RGPD). No se puede deshacer. Los archivos GPX de tu teléfono se conservan.\n\nMás información: %@";
+"ALLTREXX_UNLINK_ONLY" = "Solo desvincular";
+"ALLTREXX_UNLINK_DELETE" = "Desvincular y borrar todos los datos";
+"ALLTREXX_DELETE_CONFIRM" = "¿Eliminar definitivamente todos los datos de alltrexx.live? No se puede deshacer.";
+"ALLTREXX_DELETE" = "Eliminar";
+"ALLTREXX_DELETED" = "Tus datos en alltrexx.live se han eliminado.";
+"ALLTREXX_DELETED_COUNT" = "Tus datos en alltrexx.live se han eliminado (%d posiciones).";
+"ALLTREXX_RETRY" = "Reintentar";
