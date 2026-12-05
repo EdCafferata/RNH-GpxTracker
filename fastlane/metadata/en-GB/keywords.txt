@@ -1,0 +1,1 @@
+sailing,gps tracker,regatta,gpx,boat,yacht,nautical chart,openseamap,wind,tide,route,logbook,race

@@ -1,0 +1,1 @@
+vela,gps,regata,gpx,barco,yate,carta náutica,openseamap,viento,marea,ruta,cuaderno de bitácora

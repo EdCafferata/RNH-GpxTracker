@@ -1,0 +1,42 @@
+GPS tracker creato per la regata Ronde om Noord Holland.
+
+Registra la tua rotta su iPhone e Apple Watch. Nessun account, nessun abbonamento, nessuna complicazione: naviga e registra.
+
+Mappa e navigazione
+• Zoom in base alla velocità: la mappa regola automaticamente lo zoom sulla tua velocità. All’ancora? Zoom massimo. A tutta velocità? Panoramica ampia. Senza pulsanti.
+• Scegli il server di mappe: Apple Mappe, OpenStreetMap, OpenSeaMap (ideale in acqua) o Apple Satellite
+• Cache mappe offline: consulta in anticipo la tua zona di navigazione, anche senza internet
+
+GPS e registrazione
+• Registra l’intera rotta come traccia GPX
+• Metti in pausa e riprendi la registrazione durante la navigazione
+• Unisci più sessioni
+• Aggiungi waypoint nella posizione attuale o con una pressione prolungata sulla mappa
+• Modifica, sposta o elimina i waypoint
+
+Sicurezza
+• Opzione «Continua» nella schermata di reset: toccato per errore? Scegli Continua e la sessione prosegue
+
+Condivisione ed esportazione
+• Esporta il file GPX via e-mail, AirDrop o qualsiasi altra app
+• Importa file GPX da altre app di navigazione
+• Trasferimento file tramite iTunes
+
+Informazioni in tempo reale
+• Velocità, rotta, altitudine e precisione GPS attuali
+• Distanza registrata (totale + tratto attuale)
+
+Apple Watch
+• Registra tracce GPX in modo indipendente sul Watch
+• Pausa, ripresa e salvataggio direttamente dal polso
+• Aggiungi un waypoint nella posizione attuale
+• Visualizza la potenza del segnale GPS
+• Invia la traccia in wireless all’iPhone abbinato
+• Opzione «Continua» anche sul Watch
+
+Privacy
+• Nessun account richiesto
+• Nessun abbonamento
+• Tutti i dati GPS restano sul tuo dispositivo o nel tuo iCloud: nulla viene condiviso con terzi
+
+Disponibile in 11 lingue: olandese, inglese, tedesco, spagnolo, francese, italiano, finlandese, portoghese, russo, ucraino e cinese.

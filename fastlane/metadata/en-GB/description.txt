@@ -1,0 +1,42 @@
+GPS tracker built for the Ronde om Noord Holland sailing event.
+
+Record your route on iPhone and Apple Watch. No account, no subscription, no fuss — just sail and record.
+
+Map & Navigation
+• Speed-based map zoom — the map automatically adjusts its zoom level to your speed. Anchored? Maximum zoom. Full speed? Wide overview. No buttons needed.
+• Choose your map server: Apple Maps, OpenStreetMap, OpenSeaMap (perfect on the water) or Apple Satellite
+• Offline map cache — browse your sailing area in advance, even without internet
+
+GPS & Recording
+• Record your full sailing route as a GPX track
+• Pause and resume recording underway
+• Merge multiple sessions
+• Add waypoints at your current location or by long-pressing the map
+• Edit, move or delete waypoints
+
+Safety
+• "Continue" option in the reset screen — accidentally tapped reset? Choose Continue and your session keeps running
+
+Sharing & Export
+• Export your GPX file via email, AirDrop or any other app
+• Import existing GPX files from other navigation apps
+• File transfer via iTunes
+
+Live Information
+• Current speed, heading, altitude and GPS accuracy
+• Recorded distance (total + current segment)
+
+Apple Watch
+• Record GPX tracks independently on the Watch
+• Pause, resume and save directly from your wrist
+• Add waypoint at current location
+• Display GPS signal strength
+• Wirelessly send track to paired iPhone
+• "Continue" option available on Watch too
+
+Privacy
+• No account required
+• No subscription
+• All GPS data stays on your device or in your iCloud — nothing is shared with third parties
+
+Available in 11 languages: Dutch, English, German, Spanish, French, Italian, Finnish, Portuguese, Russian, Ukrainian and Chinese.

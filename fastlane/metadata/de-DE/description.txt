@@ -1,0 +1,42 @@
+GPS-Tracker speziell für die Segelveranstaltung Ronde om Noord Holland.
+
+Zeichne deine Route auf iPhone und Apple Watch auf. Kein Konto, kein Abo, kein Aufwand – einfach segeln und aufzeichnen.
+
+Karte & Navigation
+• Geschwindigkeitsabhängiger Zoom – die Karte passt ihre Zoomstufe automatisch deiner Geschwindigkeit an. Vor Anker? Maximal gezoomt. Volle Fahrt? Weiter Überblick. Ganz ohne Tasten.
+• Wähle deinen Kartenserver: Apple Karten, OpenStreetMap, OpenSeaMap (ideal auf dem Wasser) oder Apple Satellit
+• Offline-Kartencache – sieh dir dein Segelrevier vorab an, auch ohne Internet
+
+GPS & Aufzeichnung
+• Zeichne deine komplette Segelroute als GPX-Track auf
+• Aufzeichnung unterwegs pausieren und fortsetzen
+• Mehrere Sitzungen zusammenführen
+• Wegpunkte an deiner aktuellen Position oder per langem Druck auf die Karte hinzufügen
+• Wegpunkte bearbeiten, verschieben oder löschen
+
+Sicherheit
+• Option „Weiter“ im Zurücksetzen-Bildschirm – versehentlich getippt? Wähle Weiter und deine Sitzung läuft einfach weiter
+
+Teilen & Export
+• Exportiere deine GPX-Datei per E-Mail, AirDrop oder jede andere App
+• Importiere vorhandene GPX-Dateien aus anderen Navigations-Apps
+• Dateiübertragung über iTunes
+
+Live-Informationen
+• Aktuelle Geschwindigkeit, Kurs, Höhe und GPS-Genauigkeit
+• Aufgezeichnete Strecke (gesamt + aktueller Abschnitt)
+
+Apple Watch
+• GPX-Tracks unabhängig auf der Watch aufzeichnen
+• Pausieren, fortsetzen und speichern direkt am Handgelenk
+• Wegpunkt an der aktuellen Position hinzufügen
+• Anzeige der GPS-Signalstärke
+• Track drahtlos an das gekoppelte iPhone senden
+• Option „Weiter“ auch auf der Watch
+
+Datenschutz
+• Kein Konto erforderlich
+• Kein Abo
+• Alle GPS-Daten bleiben auf deinem Gerät oder in deiner iCloud – nichts wird mit Dritten geteilt
+
+Verfügbar in 11 Sprachen: Niederländisch, Englisch, Deutsch, Spanisch, Französisch, Italienisch, Finnisch, Portugiesisch, Russisch, Ukrainisch und Chinesisch.

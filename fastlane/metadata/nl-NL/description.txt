@@ -1,0 +1,19 @@
+GPS-tracker speciaal gebouwd voor de Ronde om Noord Holland.
+
+Leg je vaarroute vast op iPhone én Apple Watch. Geen account, geen abonnement, geen gedoe — gewoon varen en opnemen.
+
+Kaart & Navigatie • Snelheidsgebaseerde kaart-zoom — de kaart zoomt automatisch mee met je vaartsnelheid. Stilliggen? Maximaal ingezoomd. Volle snelheid? Breed overzicht. Geen knoppen. • Kies je kaartserver: Apple Maps, OpenStreetMap, OpenSeaMap (ideaal voor op het water) of Apple Satelliet • Offline kaartcache — browse het vaargebied vooraf, ook zonder internet
+
+GPS & Opname • Registreer je volledige vaarroute als GPX-spoor • Pauze en hervat de opname onderweg • Meerdere sessies samenvoegen • Waypoints toevoegen op je huidige locatie of via lang indrukken op de kaart • Waypoint naam bewerken, verplaatsen of verwijderen
+
+Veiligheid • "Doorgaan" optie in het reset-scherm — per ongeluk getikt? Kies Doorgaan en je rit loopt gewoon verder
+
+Delen & Export • Exporteer je GPX-bestand via e-mail, AirDrop of elke andere app • Importeer bestaande GPX-bestanden vanuit andere navigatie-apps • Bestandsoverdracht via iTunes
+
+Live informatie • Huidige snelheid, koers, hoogte en GPS-nauwkeurigheid • Opgenomen afstand (totaal + huidig segment)
+
+Apple Watch • Zelfstandig GPX-sporen opnemen op de Watch • Pauze, hervat en opslaan rechtstreeks vanaf je pols • Waypoint toevoegen op huidige locatie • GPS-signaalsterkte weergeven • Spoor draadloos sturen naar de gekoppelde iPhone • "Doorgaan" optie ook op de Watch
+
+Privacy • Geen account aanmaken • Geen abonnement • Alle GPS-data blijft op jouw apparaat of in jouw iCloud — niets wordt gedeeld met derden
+
+Beschikbaar in 11 talen: Nederlands, Engels, Duits, Spaans, Frans, Italiaans, Fins, Portugees, Russisch, Oekraïens en Chinees.
