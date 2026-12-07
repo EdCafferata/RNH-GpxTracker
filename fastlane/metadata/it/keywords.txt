@@ -1,1 +1,1 @@
-vela,gps,regata,gpx,barca,yacht,carta nautica,openseamap,vento,marea,rotta,diario di bordo
+vela,gps,regata,gpx,barca,yacht,carta nautica,openseamap,vento,marea,rotta,diario di bordo,nodi

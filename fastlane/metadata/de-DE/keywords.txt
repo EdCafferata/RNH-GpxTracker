@@ -1,1 +1,1 @@
-segeln,gps tracker,regatta,gpx,boot,yacht,seekarte,openseamap,wind,gezeiten,route,logbuch
+segeln,gps,regatta,gpx,boot,yacht,seekarte,openseamap,wind,gezeiten,route,logbuch,knoten
