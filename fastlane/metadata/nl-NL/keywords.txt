@@ -1,1 +1,1 @@
-zeilen,gps tracker,regatta,gpx,boot,jacht,zeekaart,openseamap,wind,getij,waterstand,route,ijmuiden
+zeilen,gps,regatta,gpx,boot,jacht,zeekaart,openseamap,wind,getij,waterstand,route,ijmuiden,golven
