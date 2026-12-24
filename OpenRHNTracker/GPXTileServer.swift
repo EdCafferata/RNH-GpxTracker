@@ -127,6 +127,21 @@ enum GPXTileServer: Int {
         }
     }
 
+    /// Is de Apple-kaart zichtbaar (zelf gekozen, of als ondergrond van een doorzichtige laag)?
+    /// Dan moeten Apple's logo en "Juridisch"-label ook zichtbaar blijven.
+    var showsAppleMap: Bool {
+        return self == .apple || self == .appleSatellite || !canReplaceMapContent
+    }
+
+    /// Verplichte bronvermelding van de kaartlaag, zichtbaar op de kaart. `nil` bij Apple (toont zelf een label).
+    var attribution: (text: String, url: String)? {
+        switch self {
+        case .apple, .appleSatellite: return nil
+        case .openStreetMap: return ("© OpenStreetMap contributors", "https://www.openstreetmap.org/copyright")
+        case .openSeaMap: return ("© OpenSeaMap contributors", "https://www.openseamap.org/")
+        }
+    }
+
     /// tile size of the third-party tile.
     ///
     /// 1x tiles are 256x256

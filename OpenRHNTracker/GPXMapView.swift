@@ -206,6 +206,9 @@ class GPXMapView: MKMapView {
     /// Gesture for heading arrow to be updated in realtime during user's map interactions
     var rotationGesture = UIRotationGestureRecognizer()
     
+    /// Bronvermelding van de gekozen kaartlaag; tik opent de licentiepagina.
+    private let attributionButton = UIButton(type: .custom)
+
     override init(frame: CGRect) {
         super.init(frame: frame)
         setupMapView()
@@ -224,6 +227,27 @@ class GPXMapView: MKMapView {
         if #available(iOS 11, *) {
             self.showsCompass = false
         }
+        setupAttributionButton()
+    }
+
+    private func setupAttributionButton() {
+        attributionButton.titleLabel?.font = .systemFont(ofSize: 10)
+        attributionButton.setTitleColor(.black, for: .normal)
+        attributionButton.backgroundColor = UIColor.white.withAlphaComponent(0.75)
+        attributionButton.contentEdgeInsets = UIEdgeInsets(top: 2, left: 6, bottom: 2, right: 6)
+        attributionButton.isHidden = true
+        attributionButton.addTarget(self, action: #selector(openAttribution), for: .touchUpInside)
+        attributionButton.translatesAutoresizingMaskIntoConstraints = false
+        addSubview(attributionButton)
+        NSLayoutConstraint.activate([
+            attributionButton.trailingAnchor.constraint(equalTo: safeAreaLayoutGuide.trailingAnchor, constant: -4),
+            attributionButton.bottomAnchor.constraint(equalTo: safeAreaLayoutGuide.bottomAnchor)
+        ])
+    }
+
+    @objc private func openAttribution() {
+        guard let link = tileServer.attribution?.url, let url = URL(string: link) else { return }
+        UIApplication.shared.open(url)
     }
     
     ///
@@ -241,16 +265,22 @@ class GPXMapView: MKMapView {
         updateMapInformation(tileServer)
     }
     
-    /// hides apple maps stuff when map tile != apple.
+    /// Toont de bronvermelding van de laag en verbergt Apple's label als de Apple-kaart niet zichtbaar is.
     func updateMapInformation(_ tileServer: GPXTileServer) {
+        let text = tileServer.attribution?.text
+        if attributionButton.title(for: .normal) != text {
+            attributionButton.setTitle(text, for: .normal)
+        }
+        attributionButton.isHidden = (text == nil)
+
         if let logoClass = NSClassFromString("MKAppleLogoImageView"),
            let mapLogo = subviews.filter({ $0.isKind(of: logoClass) }).first {
-            mapLogo.isHidden = (tileServer != .apple)
+            mapLogo.isHidden = !tileServer.showsAppleMap
         }
         
         if let textClass = NSClassFromString("MKAttributionLabel"),
            let mapText = subviews.filter({ $0.isKind(of: textClass) }).first {
-            mapText.isHidden = (tileServer != .apple)
+            mapText.isHidden = !tileServer.showsAppleMap
         }
     }
     
