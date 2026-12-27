@@ -47,3 +47,41 @@ fastlane/report.xml
 fastlane/screenshots_flat/
 *.ipa
 *.dSYM.zip
+
+# Geheimen en privégegevens: nooit in de repo
+!.env.example
+!.env.sample
+*.pfx
+*.key
+*.jks
+*.keystore
+keystore.properties
+*service-account*.json
+*wachtwoord*.txt
+*password*.txt
+*credentials*.txt
+*credentials*.json
+*secrets*.txt
+*-codes.txt
+
+# Systeem-, NAS- en tijdelijke bestanden
+._*
+.smbdelete*
+@eaDir/
+\#recycle/
+Thumbs.db
+.idea/
+*.swp
+*~
+*.log
+*.bak
+*.orig
+
+# Xcode en fastlane
+.build/
+.swiftpm/
+*.xcarchive
+*.xcresult
+*.dSYM
+fastlane/Preview.html
+fastlane/test_output/
