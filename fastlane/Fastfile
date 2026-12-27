@@ -1,8 +1,11 @@
 default_platform(:ios)
 
+# Issuer-ID staat bewust niet in deze repo: uit ASC_ISSUER_ID of ~/.appstoreconnect/issuer_id
+ASC_ISSUER = ENV["ASC_ISSUER_ID"] || File.read("#{Dir.home}/.appstoreconnect/issuer_id").strip
+
 API_KEY = app_store_connect_api_key(
   key_id:        "G389F99P3B",
-  issuer_id:     "69a6de7f-a9c3-47e3-e053-5b8c7c11a4d1",
+  issuer_id:     ASC_ISSUER,
   key_filepath:  "#{Dir.home}/.appstoreconnect/private_keys/AuthKey_G389F99P3B.p8"
 )
 
@@ -43,7 +46,7 @@ platform :ios do
       xcargs: "-allowProvisioningUpdates " \
               "-authenticationKeyPath #{Dir.home}/.appstoreconnect/private_keys/AuthKey_5R3497VHF5.p8 " \
               "-authenticationKeyID 5R3497VHF5 " \
-              "-authenticationKeyIssuerID 69a6de7f-a9c3-47e3-e053-5b8c7c11a4d1",
+              "-authenticationKeyIssuerID #{ASC_ISSUER}",
       export_options: { signingStyle: "automatic", teamID: "9J2S23WJH3" }
     )
     upload_to_testflight(
