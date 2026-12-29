@@ -4,7 +4,7 @@
 
 [![Available on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/nl/app/rhn-tracker/id1598986930)
 ![Versie](https://img.shields.io/badge/versie-2.3.0-blue)
-![Platform](https://img.shields.io/badge/platform-iOS%2017%2B%20%7C%20watchOS-lightgrey)
+![Platform](https://img.shields.io/badge/platform-iOS%2015%2B%20%7C%20watchOS-lightgrey)
 ![App Store](https://img.shields.io/badge/App%20Store-live%20🟢-brightgreen)
 
 GPS tracker voor iPhone en Apple Watch. Speciaal gebouwd voor **RNH — Ronde om Noord-Holland**. Registreer je vaarroute, voeg waypoints toe en deel je GPX-sporen via e-mail of AirDrop.
@@ -43,6 +43,7 @@ GPS tracker voor iPhone en Apple Watch. Speciaal gebouwd voor **RNH — Ronde om
 - **Live infobalk** — 2 rijen met weer, zee-informatie, neerslag en druktrend
 - **GPS batterijbesparing** — snelheidsgebaseerde GPS-nauwkeurigheid (tot 80% besparing)
 - **Lader-modus** — maximale GPS-nauwkeurigheid wanneer telefoon op de lader staat
+- **Live meevaren op alltrexx.live** — optioneel, via Voorkeuren → Alltrexx.live
 
 ### Live weer & zee (infobalk)
 | Rij | Links | Midden | Rechts |
@@ -91,13 +92,14 @@ open OpenRHNTracker.xcodeproj
 
 ## Technische details
 
-- **Platform:** iOS 17+ / watchOS
+- **Platform:** iOS 15+ / watchOS
 - **Taal:** Swift / UIKit / WatchKit
 - **Kaartcaching:** MapCache package
 - **Weer:** [Open-Meteo](https://open-meteo.com) — gratis, geen API key nodig
 - **Zeegolven:** Open-Meteo Marine API — golfhoogte, periode
+- **Waterstand:** Rijkswaterstaat DDAPI — meetpunt IJmuiden Buitenhaven
 - **OWM kaartlagen:** [OpenWeatherMap](https://openweathermap.org) — gratis account vereist
-- **Privacy:** alle GPS-data blijft op het apparaat of in iCloud als je het daar zelf plaatst — niets wordt gedeeld met derden
+- **Privacy:** je GPX-bestanden blijven op het apparaat, of in iCloud als je ze daar zelf plaatst. Voor weer en golven stuurt de app je locatie naar Open-Meteo (zonder GPS een vaste plek), en kaartbeelden komen van de gekozen kaartserver. Zet je live meevaren aan, dan gaat je positie naar alltrexx.live en is die daar openbaar te zien; dit staat standaard uit
 
 ---
 
@@ -124,4 +126,5 @@ Uitgebracht onder de **GNU General Public License v3.0**.
 Gebruikt:
 - [CoreGPX Framework](https://github.com/vincentneo/CoreGPX) door [@vincentneo](https://github.com/vincentneo)
 - [Open-Meteo](https://open-meteo.com) — weerdata + marine API
+- [Rijkswaterstaat DDAPI](https://www.rijkswaterstaat.nl/zakelijk/open-data) — waterstandsdata
 - [OpenWeatherMap](https://openweathermap.org) — kaartlagen
